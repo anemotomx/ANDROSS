@@ -1,0 +1,23 @@
+# Only publish source files and public documentation
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/docs/
+!/docs/*.svg
+!/firmware/
+!/firmware/Andross/
+!/firmware/Andross/Andross.ino
+!/firmware/Andross/catalog.h
+!/firmware/Andross/main.cpp
+!/firmware/Andross/portadas.h
+!/firmware/Andross/servidor.h
+!/firmware/Andross/sonido.h
+!/firmware/Andross/visual.h
+!/tools/
+!/tools/prepare.py
+!/tools/indexer.py
+!/tools/font.py
+!/tests/
+!/tests/test_public.py
+!/requirements.txt

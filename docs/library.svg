@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-labelledby="title desc">
+<title id="title">ANDROSS · Biblioteca</title>
+<desc id="desc">Ilustración con discos ficticios, controles a la izquierda y siete álbumes a la derecha.</desc>
+<defs>
+  <linearGradient id="ink" x2="1" y2="1"><stop stop-color="#dbff54"/><stop offset="1" stop-color="#7be2c6"/></linearGradient>
+  <g id="row"><rect width="804" height="63" rx="10" fill="#191d23"/></g>
+  <g id="skip"><path d="M-12 -14L10 0 -12 14Z M12 -14h5v28h-5Z"/></g>
+</defs>
+<rect width="1280" height="720" rx="20" fill="#101216"/>
+<g font-family="Arial,Helvetica,sans-serif" font-weight="bold" fill="#f5f2ea" font-size="24">
+<rect x="24" y="28" width="51" height="26" rx="5" stroke="#a6abb6" fill="none" stroke-width="2"/>
+<path stroke="#dfff57" stroke-width="9" d="M32 32v18m12-18v18m12-18v18m12-18v18"/>
+<text x="95" y="52" font-size="30">ANDROSS</text><circle cx="268" cy="41" r="5" fill="#91e3c1"/>
+<g fill="#292f37"><rect x="289" y="13" width="62" height="56" rx="14"/><rect x="363" y="13" width="62" height="56" rx="14"/></g>
+<path d="M302 36v10m7-17v24m7-30v36m7-28v20m7-24v28m7-21v14" stroke="#dfff57" stroke-width="4" stroke-linecap="round"/>
+<g transform="translate(394 41)" fill="none" stroke="#f5f2ea"><circle r="11" stroke-width="7"/><circle r="16" stroke-width="6" stroke-dasharray="6.4 6.17"/></g>
+<rect x="22" y="88" width="403" height="609" rx="24" fill="#191d23"/>
+<g transform="translate(95 111)">
+<rect width="256" height="256" rx="4" fill="#112a32"/>
+<g fill="none" stroke="url(#ink)" stroke-width="2.5"><ellipse cx="128" cy="128" rx="26" ry="105" transform="rotate(-52 128 128)"/><ellipse cx="128" cy="128" rx="29" ry="105" transform="rotate(-46 128 128)"/><ellipse cx="128" cy="128" rx="32" ry="105" transform="rotate(-40 128 128)"/><ellipse cx="128" cy="128" rx="35" ry="105" transform="rotate(-34 128 128)"/><ellipse cx="128" cy="128" rx="38" ry="105" transform="rotate(-28 128 128)"/><ellipse cx="128" cy="128" rx="41" ry="105" transform="rotate(-22 128 128)"/><ellipse cx="128" cy="128" rx="44" ry="105" transform="rotate(-16 128 128)"/><ellipse cx="128" cy="128" rx="47" ry="105" transform="rotate(-10 128 128)"/><ellipse cx="128" cy="128" rx="50" ry="105" transform="rotate(-4 128 128)"/><ellipse cx="128" cy="128" rx="53" ry="105" transform="rotate(2 128 128)"/><ellipse cx="128" cy="128" rx="56" ry="105" transform="rotate(8 128 128)"/><ellipse cx="128" cy="128" rx="59" ry="105" transform="rotate(14 128 128)"/><ellipse cx="128" cy="128" rx="62" ry="105" transform="rotate(20 128 128)"/><ellipse cx="128" cy="128" rx="65" ry="105" transform="rotate(26 128 128)"/><ellipse cx="128" cy="128" rx="68" ry="105" transform="rotate(32 128 128)"/><ellipse cx="128" cy="128" rx="71" ry="105" transform="rotate(38 128 128)"/><ellipse cx="128" cy="128" rx="74" ry="105" transform="rotate(44 128 128)"/><ellipse cx="128" cy="128" rx="77" ry="105" transform="rotate(50 128 128)"/><ellipse cx="128" cy="128" rx="80" ry="105" transform="rotate(56 128 128)"/><ellipse cx="128" cy="128" rx="83" ry="105" transform="rotate(62 128 128)"/><ellipse cx="128" cy="128" rx="86" ry="105" transform="rotate(68 128 128)"/><ellipse cx="128" cy="128" rx="89" ry="105" transform="rotate(74 128 128)"/><ellipse cx="128" cy="128" rx="92" ry="105" transform="rotate(80 128 128)"/></g>
+<circle cx="128" cy="128" r="23" fill="#112a32"/><circle cx="128" cy="128" r="6" fill="#dfff57"/>
+</g>
+<g text-anchor="middle"><text x="223" y="416" font-size="30">Aire de vidrio · 01</text><text x="223" y="455" fill="#a6abb6">Isla Cero</text><text x="223" y="484" font-size="18" fill="#a6abb6">Aire de vidrio</text>
+<path stroke="#353a42" stroke-width="5" d="M58 508h330M126 662h141"/><path stroke="#dfff57" stroke-width="5" d="M58 508h130"/><circle cx="188" cy="508" r="6" fill="#dfff57"/>
+<g font-size="18" fill="#a6abb6"><text x="78" y="536">1:11</text><text x="366" y="536">3:00</text></g>
+<use href="#skip" transform="translate(119 587) scale(-1 1)"/><use href="#skip" transform="translate(327 587)"/>
+<circle cx="223" cy="587" r="40" fill="#dfff57"/><path fill="#141617" d="M214 570l26 17-26 17z"/>
+<path stroke="#91e3c1" stroke-width="5" d="M126 662h70"/><text x="74" y="671">−</text><text x="371" y="671">+</text><text x="300" y="669" font-size="18">50</text></g>
+<rect x="452" y="16" width="598" height="68" rx="14" fill="#191d23"/><g fill="#292f37"><rect x="1061" y="16" width="195" height="68" rx="14"/><rect x="453" y="639" width="142" height="58" rx="14"/><rect x="1112" y="639" width="142" height="58" rx="14"/></g>
+<circle cx="487" cy="47" r="10" fill="none" stroke="#a6abb6" stroke-width="2"/><path stroke="#a6abb6" stroke-width="2" d="M494 54l10 10"/>
+<text x="517" y="59" fill="#a6abb6">Buscar en Álbumes</text><text x="1102" y="59">Portadas</text>
+<g text-anchor="middle" fill="#a6abb6"><text x="546" y="138">Artistas</text><text x="749" y="138" fill="#f5f2ea">Álbumes</text><text x="952" y="138">Canciones</text><text x="1155" y="138">Listas</text>
+<text x="852" y="676">1 – 7　 /　 8</text><text x="524" y="676" fill="#f5f2ea">&lt;</text><text x="1183" y="676" fill="#f5f2ea">&gt;</text></g>
+<path stroke="#dfff57" stroke-width="4" d="M668 157h164"/>
+<g transform="translate(451 169)"><use href="#row"/><text x="85" y="28">Aire de vidrio</text><g font-size="18" fill="#a6abb6"><text x="28" y="38">01</text><text x="86" y="54">Isla Cero　 /　 8 pistas</text></g><text x="754" y="39" fill="#dfff57">&gt;</text></g>
+<g transform="translate(451 235)"><text x="85" y="28">Bajo la bruma</text><g font-size="18" fill="#a6abb6"><text x="28" y="38">02</text><text x="86" y="54">Forma Lunar　 /　 8 pistas</text></g><text x="754" y="39" fill="#dfff57">&gt;</text></g>
+<g transform="translate(451 301)"><use href="#row"/><text x="85" y="28">Cinta solar</text><g font-size="18" fill="#a6abb6"><text x="28" y="38">03</text><text x="86" y="54">Órbita Sur　 /　 8 pistas</text></g><text x="754" y="39" fill="#dfff57">&gt;</text></g>
+<g transform="translate(451 367)"><text x="85" y="28">Delta azul</text><g font-size="18" fill="#a6abb6"><text x="28" y="38">04</text><text x="86" y="54">Taller Nube　 /　 8 pistas</text></g><text x="754" y="39" fill="#dfff57">&gt;</text></g>
+<g transform="translate(451 433)"><use href="#row"/><text x="85" y="28">Ecos de sal</text><g font-size="18" fill="#a6abb6"><text x="28" y="38">05</text><text x="86" y="54">Isla Cero　 /　 8 pistas</text></g><text x="754" y="39" fill="#dfff57">&gt;</text></g>
+<g transform="translate(451 499)"><text x="85" y="28">Faro de papel</text><g font-size="18" fill="#a6abb6"><text x="28" y="38">06</text><text x="86" y="54">Forma Lunar　 /　 8 pistas</text></g><text x="754" y="39" fill="#dfff57">&gt;</text></g>
+<g transform="translate(451 565)"><use href="#row"/><text x="85" y="28">Gravedad leve</text><g font-size="18" fill="#a6abb6"><text x="28" y="38">07</text><text x="86" y="54">Órbita Sur　 /　 8 pistas</text></g><text x="754" y="39" fill="#dfff57">&gt;</text></g>
+</g>
+</svg>
